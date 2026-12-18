@@ -1,0 +1,7 @@
+{
+    "model_name": "best_gradient_boosting_lgb",
+    "f1_optimal_threshold": 0.6,
+    "val_f1_score": 0.5391040242976461,
+    "selected_operational_threshold": 0.6,
+    "strategy_rationale": "Tối đa hóa F1-score trên Validation"
+}
